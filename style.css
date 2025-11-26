@@ -1,0 +1,119 @@
+/* style.css */
+
+/* Global Styles */
+:root {
+    --primary-color: #34495e; /* Dark Blue */
+    --secondary-color: #ecf0f1; /* Light Gray */
+    --accent-color: #e74c3c; /* Red */
+    --text-color: #333;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--secondary-color);
+    color: var(--text-color);
+}
+
+/* Header & Navigation Styling */
+header {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 15px 0;
+}
+
+/* Navigation Menu using Flexbox */
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex; /* Flexbox for navigation */
+    justify-content: center;
+    gap: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 15px;
+    transition: background-color 0.3s;
+}
+
+nav a:hover {
+    background-color: var(--accent-color);
+    border-radius: 5px;
+}
+
+/* Footer Styling */
+footer {
+    background-color: var(--primary-color);
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+/* Main Content Area */
+.container {
+    padding: 20px;
+    margin-bottom: 70px; /* Space for fixed footer */
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Table Styling (Page 2) */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    background-color: white;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+th, td {
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+th {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+/* Hover Effect */
+tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+tr:hover {
+    background-color: #e0e0e0;
+}
+
+/* CSS Grid Layout for Media Page (Page 3) */
+.media-grid {
+    display: grid;
+    /* Two columns: 1fr for left content, 2fr for video embeds */
+    grid-template-columns: 1fr 2fr; 
+    gap: 20px;
+    margin-top: 20px;
+}
+
+/* Contact Form Styling (Page 4) */
+.contact-form {
+    background-color: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    display: flex; /* Form-style layout ke liye Flexbox */
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-info p {
+    margin: 5px 0;
+}
